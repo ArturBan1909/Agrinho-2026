@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AgroPredict</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="side-bar">
+      <div class="logo">
+        <img src="imgs/Logo.png" alt="Logo-Imagem" />
+      </div>
+      <div class="menu">
+        <button>DASHBOARD</button>
+        <button>RELATÓRIOS</button>
+        <button>HISTÓRICO</button>
+        <button>CONFIGURAÇÕES</button>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="top">
+        <h1>DASHBOARD</h1>
+      </div>
+      <div class="Firsts">
+        <div class="data-hora" id="data-hora">
+          <h3 class="semana" id="diaSemana"></h3>
+          <h3 class="data" id="data"></h3>
+          <h3 class="hora" id="hora"></h3>
+        </div>
+        <div class="Celsius" id="Celsius">
+          <h3>28 C</h3>
+        </div>
+        <div class="status" id="status">
+          <h3>OK</h3>
+        </div>
+      </div>
+      <section class="infos">
+        <div class="card1">
+          <h2 class="Temp-Ar">Temperatura Ar</h2>
+          <p id="Temp-Ar"></p>
+          <h2 class="Umi-Ar">Umidade Ar</h2>
+          <p id="Umid-Ar"></p>
+        </div>
+        <div class="card2">
+          <h2 class="Temp-Ar">info3</h2>
+          <p id="Temp-Ar"></p>
+          <h2 class="Umi-Ar">info4</h2>
+          <p id="Umid-Ar"></p>
+        </div>
+        <div class="card3">
+          <h2 class="Temp-Ar">Media1</h2>
+          <p id="Media1"></p>
+          <h2 class="Umi-Ar">Media2</h2>
+          <p id="Media2"></p>
+        </div>
+      </section>
+
+      <div class="Move" id="Move">
+        <img src="imgs/Irigar.png" alt="Irigar-imagem" />
+        <h3>SISTEMA DE IRRIGAÇÃO AUTOMÁTICA</h3>
+        <p id="irrigar"></p>
+        <img src="imgs/Ventilar.png" alt="Ventilar-imagem" />
+        <h3>SISTEMA DE VENTILAÇÃO AUTOMÁTICA</h3>
+        <p id="ventilar"></p>
+      </div>
+    </div>
+
+    <script src="java.js"></script>
+  </body>
+</html>
